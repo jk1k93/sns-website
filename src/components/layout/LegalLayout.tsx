@@ -55,7 +55,7 @@ export function LegalLayout({ title, lastUpdated, intro, sections, children }: P
       </main>
       <footer className="legal__footer">
         © {new Date().getFullYear()} TurfRank Technologies · <a href="/privacy-policy">Privacy Policy</a> ·{' '}
-        <a href="/terms">Terms of Service</a>
+        <a href="/terms">Terms of Service</a> · <a href="/delete-account">Delete account</a>
       </footer>
     </div>
   )
